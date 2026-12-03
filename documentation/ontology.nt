@@ -1,10 +1,10 @@
 <https://edint.es/def/alumbrado-publico> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://edint.es/def/alumbrado-publico> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/alumbrado-publico/0.1.1> .
+<https://edint.es/def/alumbrado-publico> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/alumbrado-publico/0.1.2> .
 <https://edint.es/def/alumbrado-publico> <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/2004/02/skos/core> .
 <https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/abstract> "Ontología para la representación de datos de alumbrado público. Modela la composición modular de farolas, la infraestructura eléctrica, el consumo energético y los parámetros fotométricos y de contaminación lumínica."@en .
 <https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/abstract> "Ontología para la representación de datos de alumbrado público. Modela la composición modular de farolas, la infraestructura eléctrica, el consumo energético y los parámetros fotométricos y de contaminación lumínica."@es .
-<https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Public Street Lighting Ontology. EDINT. Revision: v0.1.1."@en .
-<https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Alumbrado Público. EDINT. Revisión: v0.1.1."@es .
+<https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Public Street Lighting Ontology. EDINT. Revision: v0.1.2."@en .
+<https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Alumbrado Público. EDINT. Revisión: v0.1.2."@es .
 <https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/created> "2026-05-07"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/creator> _:genid1 .
 _:genid1 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
@@ -26,9 +26,9 @@ _:genid6 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 _:genid6 <http://xmlns.com/foaf/0.1/name> "Oscar Corcho" .
 <https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/description> "Ontology for representing public street lighting data in the context of FEMP (Spanish Federation of Municipalities and Provinces). Models: modular composition of streetlights (post, luminaire, lamp, box), electrical infrastructure (control center), energy consumption as SOSA observation with QUDT result, luminaire model catalog, manufacturer, photometric parameters and light pollution (FHS, zones E1-E4), and conservation status. Measurement units with QUDT."@en .
 <https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/description> "Ontología para la representación de datos de alumbrado público en el contexto de la FEMP. Modela: composición modular de farolas (poste, luminaria, lámpara, caja), infraestructura eléctrica (centro de mando), consumo energético como observación SOSA con resultado QUDT, catálogo de modelos de luminaria, fabricante, parámetros fotométricos y de contaminación lumínica (FHS, zonas E1-E4), y estado de conservación. Unidades de medida con QUDT."@es .
-<https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/issued> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/issued> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> .
-<https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/modified> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/modified> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/alumbrado-publico> <http://purl.org/dc/terms/publisher> _:genid7 .
 _:genid7 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid7 <http://xmlns.com/foaf/0.1/name> "FEMP" .
@@ -43,8 +43,8 @@ _:genid7 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/alumbrado-publico> <http://www.w3.org/2000/01/rdf-schema#label> "Alumbrado Público"@es .
 <https://edint.es/def/alumbrado-publico> <http://www.w3.org/2000/01/rdf-schema#label> "Public Street Lighting"@en .
 <https://edint.es/def/alumbrado-publico> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://github.com/opencitydata/urbanismo-infraestructuras-alumbrado-publico> .
-<https://edint.es/def/alumbrado-publico> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-alumbrado-publico/releases/tag/v0.1.0> .
-<https://edint.es/def/alumbrado-publico> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
+<https://edint.es/def/alumbrado-publico> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-alumbrado-publico/releases/tag/v0.1.1> .
+<https://edint.es/def/alumbrado-publico> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.2" .
 <https://edint.es/def/alumbrado-publico> <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-alumbrado-publico> .
 <https://edint.es/def/alumbrado-publico> <https://schema.org/creativeWorkStatus> "Ontology Specification"@en .
 <https://edint.es/def/alumbrado-publico> <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" .

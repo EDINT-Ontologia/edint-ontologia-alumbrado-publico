@@ -15,12 +15,12 @@
      xmlns:vocab="https://w3id.org/widoco/vocab#"
      xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/alumbrado-publico">
-        <owl:versionIRI rdf:resource="https://edint.es/def/alumbrado-publico/0.1.1"/>
+        <owl:versionIRI rdf:resource="https://edint.es/def/alumbrado-publico/0.1.2"/>
         <owl:imports rdf:resource="http://www.w3.org/2004/02/skos/core"/>
         <terms:abstract xml:lang="en">Ontología para la representación de datos de alumbrado público. Modela la composición modular de farolas, la infraestructura eléctrica, el consumo energético y los parámetros fotométricos y de contaminación lumínica.</terms:abstract>
         <terms:abstract xml:lang="es">Ontología para la representación de datos de alumbrado público. Modela la composición modular de farolas, la infraestructura eléctrica, el consumo energético y los parámetros fotométricos y de contaminación lumínica.</terms:abstract>
-        <terms:bibliographicCitation xml:lang="en">EDINT Public Street Lighting Ontology. EDINT. Revision: v0.1.1.</terms:bibliographicCitation>
-        <terms:bibliographicCitation xml:lang="es">Ontología EDINT de Alumbrado Público. EDINT. Revisión: v0.1.1.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="en">EDINT Public Street Lighting Ontology. EDINT. Revision: v0.1.2.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="es">Ontología EDINT de Alumbrado Público. EDINT. Revisión: v0.1.2.</terms:bibliographicCitation>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-05-07</terms:created>
         <terms:creator rdf:nodeID="genid1"/>
         <terms:creator rdf:nodeID="genid2"/>
@@ -30,9 +30,9 @@
         <terms:creator rdf:nodeID="genid6"/>
         <terms:description xml:lang="en">Ontology for representing public street lighting data in the context of FEMP (Spanish Federation of Municipalities and Provinces). Models: modular composition of streetlights (post, luminaire, lamp, box), electrical infrastructure (control center), energy consumption as SOSA observation with QUDT result, luminaire model catalog, manufacturer, photometric parameters and light pollution (FHS, zones E1-E4), and conservation status. Measurement units with QUDT.</terms:description>
         <terms:description xml:lang="es">Ontología para la representación de datos de alumbrado público en el contexto de la FEMP. Modela: composición modular de farolas (poste, luminaria, lámpara, caja), infraestructura eléctrica (centro de mando), consumo energético como observación SOSA con resultado QUDT, catálogo de modelos de luminaria, fabricante, parámetros fotométricos y de contaminación lumínica (FHS, zonas E1-E4), y estado de conservación. Unidades de medida con QUDT.</terms:description>
-        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:issued>
+        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:issued>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:modified>
         <terms:publisher rdf:nodeID="genid7"/>
         <terms:title xml:lang="en">EDINT Public Street Lighting Ontology</terms:title>
         <terms:title xml:lang="es">Ontología EDINT de Alumbrado Público</terms:title>
@@ -44,8 +44,8 @@
         <rdfs:label xml:lang="es">Alumbrado Público</rdfs:label>
         <rdfs:label xml:lang="en">Public Street Lighting</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://github.com/opencitydata/urbanismo-infraestructuras-alumbrado-publico"/>
-        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-alumbrado-publico/releases/tag/v0.1.0"/>
-        <owl:versionInfo>0.1.1</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-alumbrado-publico/releases/tag/v0.1.1"/>
+        <owl:versionInfo>0.1.2</owl:versionInfo>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-alumbrado-publico"/>
         <schema:creativeWorkStatus xml:lang="en">Ontology Specification</schema:creativeWorkStatus>
         <schema:funding>Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)</schema:funding>
