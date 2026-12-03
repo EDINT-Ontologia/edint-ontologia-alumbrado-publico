@@ -5,7 +5,7 @@
 
 PREFIX edintalu: <https://edint.es/def/alumbrado-publico#>
 PREFIX esdir:    <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#>
-PREFIX schema:   <http://schema.org/>
+PREFIX schema:   <https://schema.org/>
 
 # -----------------------------------------------------------------------------
 # Farolas en una calle específica (búsqueda por nombre de vía)
